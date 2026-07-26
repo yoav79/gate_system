@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { validateDefinition, DefinitionValidationError } from '../src/gate-system/definition-validator.js';
-import { CheckRegistry } from '../src/gate-system/check-registry.js';
+import { validateDefinition, DefinitionValidationError } from '../src/gate-engine/definition-validator.js';
+import { CheckRegistry } from '../src/gate-engine/check-registry.js';
 
 function createRegistry(): CheckRegistry {
   const registry = new CheckRegistry();

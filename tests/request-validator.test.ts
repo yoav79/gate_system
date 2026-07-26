@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { validateRequest, RequestValidationError } from '../src/gate-system/request-validator.js';
+import { validateRequest, RequestValidationError } from '../src/gate-engine/request-validator.js';
 
 const validRequest = {
   executionId: 'exec-001',

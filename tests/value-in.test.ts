@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { createValueInEvaluator, validateParams } from '../src/gate-system/value-in.js';
+import { createValueInEvaluator, validateParams } from '../src/gate-engine/value-in.js';
 
 describe('TASK-012 — value-in evaluator', () => {
   describe('AC-001: valor en allowed → PASS', () => {

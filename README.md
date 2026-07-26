@@ -31,8 +31,8 @@ npm run build
 ```
 
 ```ts
-import { registerEvaluator, registerDefinition, evaluate } from './gate-system/index.js';
-import { createRequiredPathEvaluator } from './gate-system/index.js';
+import { registerEvaluator, registerDefinition, evaluate } from './gate-engine/index.js';
+import { createRequiredPathEvaluator } from './gate-engine/index.js';
 
 registerEvaluator(createRequiredPathEvaluator({ path: 'data' }));
 

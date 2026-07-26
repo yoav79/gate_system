@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { sha256Hash } from '../src/gate-system/hash.js';
-import { canonicalStringify } from '../src/gate-system/canonical-json.js';
+import { sha256Hash } from '../src/gate-engine/hash.js';
+import { canonicalStringify } from '../src/gate-engine/canonical-json.js';
 
 describe('TASK-002 — sha256Hash', () => {
   describe('AC-001: hash SHA-256 válido de 64 caracteres hex', () => {

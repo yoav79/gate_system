@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import {
   createStringNotEmptyEvaluator,
   validateParams,
-} from '../src/gate-system/string-not-empty.js';
+} from '../src/gate-engine/string-not-empty.js';
 
 describe('TASK-010 — string-not-empty evaluator', () => {
   describe('AC-001: string no vacío → PASS', () => {

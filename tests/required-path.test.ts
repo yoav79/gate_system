@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { createRequiredPathEvaluator, validateParams } from '../src/gate-system/required-path.js';
+import { createRequiredPathEvaluator, validateParams } from '../src/gate-engine/required-path.js';
 
 describe('TASK-009 — required-path evaluator', () => {
   describe('AC-001: ruta existe → PASS', () => {

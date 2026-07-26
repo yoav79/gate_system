@@ -1,8 +1,8 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { evaluate } from '../src/gate-system/gate-engine.js';
-import { registerDefinition, defaultRegistry as defRegistry } from '../src/gate-system/registry.js';
-import { registerEvaluator, CheckRegistry } from '../src/gate-system/check-registry.js';
-import { defaultRegistry as checkRegistry } from '../src/gate-system/check-registry.js';
+import { evaluate } from '../src/gate-engine/gate-engine.js';
+import { registerDefinition, defaultRegistry as defRegistry } from '../src/gate-engine/registry.js';
+import { registerEvaluator, CheckRegistry } from '../src/gate-engine/check-registry.js';
+import { defaultRegistry as checkRegistry } from '../src/gate-engine/check-registry.js';
 
 beforeEach(() => {
   defRegistry.clear();

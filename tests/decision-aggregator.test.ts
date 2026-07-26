@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { aggregateChecks, GateCheckResult } from '../src/gate-system/decision-aggregator.js';
+import { aggregateChecks, GateCheckResult } from '../src/gate-engine/decision-aggregator.js';
 
 function result(status: GateCheckResult['status'], required = true): GateCheckResult {
   return { status, required };

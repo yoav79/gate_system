@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { runCliValidateDefinition } from '../src/gate-system/cli-validate-definition.js';
-import { registerEvaluator, defaultRegistry as checkRegistry } from '../src/gate-system/check-registry.js';
+import { runCliValidateDefinition } from '../src/gate-engine/cli-validate-definition.js';
+import { registerEvaluator, defaultRegistry as checkRegistry } from '../src/gate-engine/check-registry.js';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';

@@ -104,8 +104,8 @@ No hay deuda técnica ni bugs abiertos en esta versión.
 
 | Archivo | Propósito |
 |---------|-----------|
-| `src/gate-system/index.ts` | Entry point con todas las exportaciones públicas |
-| `src/gate-system/*.ts` | 23 módulos de implementación |
+| `src/gate-engine/index.ts` | Entry point con todas las exportaciones públicas |
+| `src/gate-engine/*.ts` | 23 módulos de implementación |
 | `tests/*.test.ts` | 25 archivos con 270 tests |
 | `.devflow/execution/execution-state.json` | Estado de ejecución (revision 57, 28/28 tareas) |
 | `.devflow/execution/selection.json` | Última selección: NO_READY_TASK |

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { readPath } from '../src/gate-system/path-reader.js';
+import { readPath } from '../src/gate-engine/path-reader.js';
 
 describe('TASK-005 — readPath', () => {
   describe('AC-001: ruta existente devuelve el valor correcto', () => {

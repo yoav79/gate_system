@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { createBooleanEqualsEvaluator, validateParams } from '../src/gate-system/boolean-equals.js';
+import { createBooleanEqualsEvaluator, validateParams } from '../src/gate-engine/boolean-equals.js';
 
 describe('TASK-011 — boolean-equals evaluator', () => {
   describe('AC-001: booleano coincide con expected → PASS', () => {

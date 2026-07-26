@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { defaultRegistry, listDefinitions, registerDefinition } from '../src/gate-system/registry.js';
+import { defaultRegistry, listDefinitions, registerDefinition } from '../src/gate-engine/registry.js';
 
 beforeEach(() => {
   defaultRegistry.clear();

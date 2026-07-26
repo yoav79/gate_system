@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { buildResult, buildSummary, suggestTransition } from '../src/gate-system/result-builder.js';
-import type { GateCheckResult, GateDecision } from '../src/gate-system/decision-aggregator.js';
+import { buildResult, buildSummary, suggestTransition } from '../src/gate-engine/result-builder.js';
+import type { GateCheckResult, GateDecision } from '../src/gate-engine/decision-aggregator.js';
 
 function makeChecks(...statuses: GateCheckResult['status'][]): GateCheckResult[] {
   return statuses.map((s) => ({ status: s, required: true }));

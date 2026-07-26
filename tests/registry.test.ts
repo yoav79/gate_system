@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { registerDefinition, DefinitionRegistry } from '../src/gate-system/registry.js';
+import { registerDefinition, DefinitionRegistry } from '../src/gate-engine/registry.js';
 
 describe('TASK-003 — registerDefinition', () => {
   describe('AC-001: definición válida se registra y queda disponible para consulta', () => {

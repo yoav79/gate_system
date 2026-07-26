@@ -1,5 +1,5 @@
 {
-  "name": "@gate-system/core",
+  "name": "@gate-engine/core",
   "version": "0.1.0",
   "type": "module",
   "main": "dist/index.js",

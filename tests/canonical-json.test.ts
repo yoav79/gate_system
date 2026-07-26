@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { canonicalStringify } from '../src/gate-system/canonical-json.js';
+import { canonicalStringify } from '../src/gate-engine/canonical-json.js';
 
 describe('TASK-001 — canonicalStringify', () => {
   describe('AC-001: claves ordenadas alfabéticamente', () => {

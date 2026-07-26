@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { registerEvaluator, CheckRegistry, GateCheckEvaluator } from '../src/gate-system/check-registry.js';
+import { registerEvaluator, CheckRegistry, GateCheckEvaluator } from '../src/gate-engine/check-registry.js';
 
 function dummyEvaluator(id: string): GateCheckEvaluator {
   return { id, evaluate: () => 'PASS' as const };

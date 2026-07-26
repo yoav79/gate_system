@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { createArrayNotEmptyEvaluator, validateParams } from '../src/gate-system/array-not-empty.js';
+import { createArrayNotEmptyEvaluator, validateParams } from '../src/gate-engine/array-not-empty.js';
 
 describe('TASK-014 — array-not-empty evaluator', () => {
   describe('AC-001: array con elementos → PASS', () => {

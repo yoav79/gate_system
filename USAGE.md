@@ -34,8 +34,8 @@ npm run typecheck # verifica tipos
 ## Estructura del proyecto
 
 ```
-gate-system/
-├── src/gate-system/
+gate-engine/
+├── src/gate-engine/
 │   ├── index.ts                  # Entry point — exporta todo
 │   ├── canonical-json.ts         # TASK-001: JSON canónico
 │   ├── hash.ts                   # TASK-002: SHA-256
@@ -66,7 +66,7 @@ gate-system/
 
 ## Main entry point
 
-`src/gate-system/index.ts` es el punto de entrada. Exporta todas las funciones públicas:
+`src/gate-engine/index.ts` es el punto de entrada. Exporta todas las funciones públicas:
 
 ```ts
 // Funciones principales
@@ -103,7 +103,7 @@ import {
   runCliEvaluate,
   runCliValidateDefinition,
   runCliExplain,
-} from './gate-system/index.js';
+} from './gate-engine/index.js';
 
 // Tipos
 import type {
@@ -124,7 +124,7 @@ import type {
   CliEvaluateParams,
   CliValidateDefinitionParams,
   CliExplainParams,
-} from './gate-system/index.js';
+} from './gate-engine/index.js';
 ```
 
 ## Tests
@@ -289,10 +289,10 @@ Creas una definición que describe los checks que debe pasar la respuesta
 del agente:
 
 ```ts
-import { registerEvaluator, registerDefinition } from './gate-system/index.js';
-import { createRequiredPathEvaluator } from './gate-system/index.js';
-import { createStringNotEmptyEvaluator } from './gate-system/index.js';
-import { validateDefinition, blockEvalInDefinition } from './gate-system/index.js';
+import { registerEvaluator, registerDefinition } from './gate-engine/index.js';
+import { createRequiredPathEvaluator } from './gate-engine/index.js';
+import { createStringNotEmptyEvaluator } from './gate-engine/index.js';
+import { validateDefinition, blockEvalInDefinition } from './gate-engine/index.js';
 
 // Registrar los evaluadores disponibles
 registerEvaluator(createRequiredPathEvaluator({ path: 'result.status' }));
@@ -319,7 +319,7 @@ registerDefinition(definition);
 Una vez que el agente produce un resultado, lo pasas por el engine:
 
 ```ts
-import { evaluate } from './gate-system/index.js';
+import { evaluate } from './gate-engine/index.js';
 
 const respuestaDelAgente = {
   executionId: 'exec-001',
@@ -349,7 +349,7 @@ if ('error' in resultado) {
 ### 3. Consultar definiciones disponibles
 
 ```ts
-import { listDefinitions, getDefinition } from './gate-system/index.js';
+import { listDefinitions, getDefinition } from './gate-engine/index.js';
 
 // Todas las definiciones registradas
 const todas = listDefinitions();
@@ -368,7 +368,7 @@ Todas las funciones CLI leen archivos JSON y escriben a stdout. Están diseñada
 ### CLI evaluate
 
 ```ts
-import { runCliEvaluate } from './gate-system/index.js';
+import { runCliEvaluate } from './gate-engine/index.js';
 
 const output = runCliEvaluate({
   definitionPath: './definition.json',
@@ -405,7 +405,7 @@ console.log(output);
 ### CLI validate-definition
 
 ```ts
-import { runCliValidateDefinition } from './gate-system/index.js';
+import { runCliValidateDefinition } from './gate-engine/index.js';
 
 console.log(runCliValidateDefinition({ definitionPath: './gate.json' }));
 // → "Definition 'deploy-gate' version '1.0' is valid"
@@ -414,7 +414,7 @@ console.log(runCliValidateDefinition({ definitionPath: './gate.json' }));
 ### CLI explain
 
 ```ts
-import { runCliExplain } from './gate-system/index.js';
+import { runCliExplain } from './gate-engine/index.js';
 
 console.log(runCliExplain({ resultPath: './result.json' }));
 // → Desglose formateado de checks, decisiones, resumen y hashes

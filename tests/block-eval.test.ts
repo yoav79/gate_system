@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { blockEvalInDefinition, EvalInDefinitionError } from '../src/gate-system/block-eval.js';
+import { blockEvalInDefinition, EvalInDefinitionError } from '../src/gate-engine/block-eval.js';
 
 describe('TASK-026 — blockEvalInDefinition', () => {
   describe('AC-001: definición con eval → error DEFINITION_INVALID', () => {

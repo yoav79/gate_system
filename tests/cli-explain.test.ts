@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { runCliExplain } from '../src/gate-system/cli-explain.js';
+import { runCliExplain } from '../src/gate-engine/cli-explain.js';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';

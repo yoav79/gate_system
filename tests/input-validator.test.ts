@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { validateInputSize } from '../src/gate-system/input-validator.js';
+import { validateInputSize } from '../src/gate-engine/input-validator.js';
 
 describe('TASK-028 — validateInputSize', () => {
   describe('AC-001: input dentro del límite → procesado', () => {

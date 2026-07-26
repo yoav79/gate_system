@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { handleEngineError, handleEngineErrorWithCode } from '../src/gate-system/engine-error-handler.js';
+import { handleEngineError, handleEngineErrorWithCode } from '../src/gate-engine/engine-error-handler.js';
 
 describe('TASK-008 — handleEngineError', () => {
   describe('AC-001: executionStatus ERROR', () => {

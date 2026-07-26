@@ -1,8 +1,8 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { runCliEvaluate } from '../src/gate-system/cli-evaluate.js';
-import { evaluate } from '../src/gate-system/gate-engine.js';
-import { registerEvaluator, defaultRegistry as checkRegistry } from '../src/gate-system/check-registry.js';
-import { defaultRegistry as defRegistry } from '../src/gate-system/registry.js';
+import { runCliEvaluate } from '../src/gate-engine/cli-evaluate.js';
+import { evaluate } from '../src/gate-engine/gate-engine.js';
+import { registerEvaluator, defaultRegistry as checkRegistry } from '../src/gate-engine/check-registry.js';
+import { defaultRegistry as defRegistry } from '../src/gate-engine/registry.js';
 import { writeFileSync, unlinkSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';

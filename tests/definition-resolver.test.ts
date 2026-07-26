@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { getDefinition, DefinitionNotFoundError } from '../src/gate-system/definition-resolver.js';
-import { defaultRegistry } from '../src/gate-system/registry.js';
+import { getDefinition, DefinitionNotFoundError } from '../src/gate-engine/definition-resolver.js';
+import { defaultRegistry } from '../src/gate-engine/registry.js';
 
 beforeEach(() => {
   defaultRegistry.clear();
